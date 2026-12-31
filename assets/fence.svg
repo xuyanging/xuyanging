@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="190" viewBox="0 0 1080 190" color="#ff9945">
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="currentColor" fill="none" opacity=".16"/></pattern>
+<pattern id="hazard" width="32" height="20" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)"><rect width="18" height="20" fill="currentColor"/></pattern>
+<linearGradient id="fade"><stop stop-color="currentColor" stop-opacity="0"/><stop offset="1" stop-color="currentColor" stop-opacity=".25"/></linearGradient>
+<style>
+text{font-family:'Courier New',monospace;font-weight:bold;fill:currentColor}
+.title{font-family:Arial,sans-serif;font-weight:900;fill:#fff3dc;letter-spacing:-1px}
+@media (prefers-reduced-motion:no-preference){
+.spin{animation:r 9s linear infinite}.pulse{animation:p 2s ease-in-out infinite alternate}
+.flow{animation:f 3s linear infinite}.scan{animation:s 4s linear infinite}
+.float{animation:b 2.5s ease-in-out infinite alternate}
+@keyframes r{to{transform:rotate(360deg)}}@keyframes p{to{opacity:.25}}
+@keyframes f{to{stroke-dashoffset:-192}}@keyframes s{from{transform:translateX(-180px)}to{transform:translateX(1080px)}}
+@keyframes b{to{transform:translateY(-10px)}}
+}
+</style></defs>
+<rect width="1080" height="190" fill="#0c0b11"/>
+<path d="M0 0H220L180 190H0Z" fill="url(#grid)"/>
+<path d="M0 0H220L180 190H0Z" fill="url(#fade)"/>
+<g transform="translate(102 96)" stroke="currentColor" fill="none" stroke-width="2"><path d="M-65 -52h130v104H-65Z M-65 18h100v34M-25 18v-70M-25 -13h58v-39M-44 18v-26H-65" opacity=".48"/><path class="flow" d="M-55 -42h110v84H-55Z" stroke-width="5" stroke-dasharray="12 4"/><path d="M-76 0H76" stroke-width="6" class="float"/></g>
+<path d="M215 0L175 190M221 0L181 190" stroke="currentColor"/>
+<rect x="248" y="19" width="110" height="29" fill="currentColor"/>
+<text x="257" y="41" font-size="22" style="fill:#100c13">FILE 03</text>
+<text x="378" y="41" font-size="22" >PYTHON  /  DOCUMENT AI</text>
+<text x="245" y="105" font-size="56" class="title">FenceLite</text>
+<text x="248" y="155" font-size="33" style="font-family:sans-serif;fill:#e0dce5;font-weight:500">施工图识别 · 从 PDF 中定位围栏</text>
+
+<path d="M947 0H1080V190H947Z" fill="url(#grid)"/>
+<path d="M972 117l58-58m-55 0h55v55" stroke="currentColor" stroke-width="10" fill="none"/>
+<rect x="962" y="150" width="83" height="11" fill="url(#hazard)" class="pulse"/>
+<path d="M0 189H1080" stroke="currentColor" opacity=".45"/>
+</svg>

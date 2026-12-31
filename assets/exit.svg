@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="78" viewBox="0 0 1080 78" color="#ff4525">
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="currentColor" fill="none" opacity=".16"/></pattern>
+<pattern id="hazard" width="32" height="20" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)"><rect width="18" height="20" fill="currentColor"/></pattern>
+<linearGradient id="fade"><stop stop-color="currentColor" stop-opacity="0"/><stop offset="1" stop-color="currentColor" stop-opacity=".25"/></linearGradient>
+<style>
+text{font-family:'Courier New',monospace;font-weight:bold;fill:currentColor}
+.title{font-family:Arial,sans-serif;font-weight:900;fill:#fff3dc;letter-spacing:-1px}
+@media (prefers-reduced-motion:no-preference){
+.spin{animation:r 9s linear infinite}.pulse{animation:p 2s ease-in-out infinite alternate}
+.flow{animation:f 3s linear infinite}.scan{animation:s 4s linear infinite}
+.float{animation:b 2.5s ease-in-out infinite alternate}
+@keyframes r{to{transform:rotate(360deg)}}@keyframes p{to{opacity:.25}}
+@keyframes f{to{stroke-dashoffset:-192}}@keyframes s{from{transform:translateX(-180px)}to{transform:translateX(1080px)}}
+@keyframes b{to{transform:translateY(-10px)}}
+}
+</style></defs>
+<rect width="1080" height="78" fill="#0c0b11"/>
+<rect width="1080" height="78" fill="url(#hazard)"/><path d="M225 0H885L846 78H186Z" fill="currentColor"/><text x="535" y="51" font-size="35" text-anchor="middle" style="fill:#100b10">OPEN ALL REPOSITORIES  ↗</text>
+
+</svg>

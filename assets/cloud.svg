@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="190" viewBox="0 0 1080 190" color="#be93ff">
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="currentColor" fill="none" opacity=".16"/></pattern>
+<pattern id="hazard" width="32" height="20" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)"><rect width="18" height="20" fill="currentColor"/></pattern>
+<linearGradient id="fade"><stop stop-color="currentColor" stop-opacity="0"/><stop offset="1" stop-color="currentColor" stop-opacity=".25"/></linearGradient>
+<style>
+text{font-family:'Courier New',monospace;font-weight:bold;fill:currentColor}
+.title{font-family:Arial,sans-serif;font-weight:900;fill:#fff3dc;letter-spacing:-1px}
+@media (prefers-reduced-motion:no-preference){
+.spin{animation:r 9s linear infinite}.pulse{animation:p 2s ease-in-out infinite alternate}
+.flow{animation:f 3s linear infinite}.scan{animation:s 4s linear infinite}
+.float{animation:b 2.5s ease-in-out infinite alternate}
+@keyframes r{to{transform:rotate(360deg)}}@keyframes p{to{opacity:.25}}
+@keyframes f{to{stroke-dashoffset:-192}}@keyframes s{from{transform:translateX(-180px)}to{transform:translateX(1080px)}}
+@keyframes b{to{transform:translateY(-10px)}}
+}
+</style></defs>
+<rect width="1080" height="190" fill="#0c0b11"/>
+<path d="M0 0H220L180 190H0Z" fill="url(#grid)"/>
+<path d="M0 0H220L180 190H0Z" fill="url(#fade)"/>
+<g transform="translate(102 96)" stroke="currentColor" fill="none" stroke-width="2"><g class="float"><path d="M0 3l65 28 -65 28 -65 -28Z" fill="#17111f"/><path d="M-65 31v9l65 28 65 -28v-9" opacity=".55"/><path d="M0 -25l65 28 -65 28 -65 -28Z" fill="#17111f"/><path d="M-65 3v9l65 28 65 -28v-9" opacity=".55"/><path d="M0 -53l65 28 -65 28 -65 -28Z" fill="#17111f"/><path d="M-65 -25v9l65 28 65 -28v-9" opacity=".55"/></g></g>
+<path d="M215 0L175 190M221 0L181 190" stroke="currentColor"/>
+<rect x="248" y="19" width="110" height="29" fill="currentColor"/>
+<text x="257" y="41" font-size="22" style="fill:#100c13">FILE 02</text>
+<text x="378" y="41" font-size="22" >SWIFT  /  KOTLIN  /  PYTHON</text>
+<text x="245" y="105" font-size="56" class="title">CloudRive</text>
+<text x="248" y="155" font-size="33" style="font-family:sans-serif;fill:#e0dce5;font-weight:500">自托管云盘 · 跨端共享文件</text>
+
+<path d="M947 0H1080V190H947Z" fill="url(#grid)"/>
+<path d="M972 117l58-58m-55 0h55v55" stroke="currentColor" stroke-width="10" fill="none"/>
+<rect x="962" y="150" width="83" height="11" fill="url(#hazard)" class="pulse"/>
+<path d="M0 189H1080" stroke="currentColor" opacity=".45"/>
+</svg>
